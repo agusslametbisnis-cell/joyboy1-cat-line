@@ -6,6 +6,10 @@
 
 Entry for make.fun's "Describe Your Cat in One Line" bounty: `main.py` (Python 3, standard library only) writes exactly one line to `/output/entry.txt` — a single-line description of my orange tabby Mochi: the 4 a.m. yowling shift at the rice cooker, then a nap on my laptop with both paws parked on Enter. The line is 155 characters, UTF-8, with no trailing newline, within the bounty gate of 1–200 characters.
 
+## Why this line
+
+It names one exact cat (Mochi, orange tabby) and two observed habits rather than a generic cat cliché: the 4 a.m. yowling at the rice cooker until breakfast lands, and the nap on the laptop with both paws parked on Enter. The humour comes from the routine itself — a cat with a work shift and a favourite key to sit on.
+
 ## Run it
 
 ```sh
